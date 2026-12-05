@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaultbridge-mcp"
+version = "0.1.0"
+description = "Zero-dependency local-first MCP server for Markdown and Obsidian vaults with SQLite FTS5 indexing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "UDvoid" },
+]
+keywords = ["mcp", "obsidian", "markdown", "sqlite", "fts5", "knowledge-base", "ai-agent"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Indexing",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.scripts]
+vaultbridge = "vaultbridge.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/UDvoid/vaultbridge-mcp"
+Repository = "https://github.com/UDvoid/vaultbridge-mcp"
+Issues = "https://github.com/UDvoid/vaultbridge-mcp/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
