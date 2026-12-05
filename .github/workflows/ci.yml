@@ -28,5 +28,5 @@ jobs:
 
       - name: Verify editable install and CLI entrypoint
         run: |
-          pip install --no-build-isolation -e .
+          pip install -e .
           vaultbridge --version

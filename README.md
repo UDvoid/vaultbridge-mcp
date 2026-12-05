@@ -50,8 +50,8 @@ Give Claude Code, Cursor, Codex, and Gemini CLI fast, structured, read-only acce
 ### 1. Install
 
 ```bash
-# Editable local install (zero external dependencies)
-pip install --no-build-isolation -e .
+# Editable local install (zero runtime dependencies)
+pip install -e .
 
 # Or run directly from source with zero installation
 PYTHONPATH=src python3 -m vaultbridge --version
