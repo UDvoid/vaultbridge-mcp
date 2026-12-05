@@ -206,7 +206,7 @@ PYTHONPATH=src pytest -v
 
 VaultBridge Core is open-source (MIT) and designed to remain fast, self-contained, and genuinely useful on its own. For power users running multi-agent knowledge workflows across multiple tools, an optional **VaultBridge Pro** add-on builds on top of the same local-first philosophy:
 
-| Capability | VaultBridge Core (MIT) | VaultBridge Pro ($29 / ¥69) |
+| Capability | VaultBridge Core (MIT) | VaultBridge Pro ($29 One-Time) |
 | --- | :---: | :---: |
 | Local SQLite FTS5 incremental indexing (EN + CJK) | Included | Included |
 | 5 read-only MCP tools (`vb_brief`, `vb_search`, `vb_get`, `vb_related`, `vb_status`) | Included | Included |
@@ -218,7 +218,7 @@ VaultBridge Core is open-source (MIT) and designed to remain fast, self-containe
 | Ready-to-use Obsidian Starter Vault & cross-client AI rules templates (`init-vault`) | — | Included |
 
 <!-- VAULTBRIDGE_PRO_LINKS_START -->
-**VaultBridge Pro (v1.0.0)** checkout links (Afdian ¥69 for CN developers & Creem $29 one-time for international buyers) are being finalized — star/watch this repository or follow [`@udvoid`](https://x.com/udvoid) for the live release links.
+**VaultBridge Pro (v1.0.0 — $29 one-time)** checkout via Creem.io is going live shortly — star/watch this repository or follow [`@udvoid`](https://x.com/udvoid) for the live release link.
 <!-- VAULTBRIDGE_PRO_LINKS_END -->
 
 ---
