@@ -218,7 +218,7 @@ VaultBridge Core is open-source (MIT) and designed to remain fast, self-containe
 | Ready-to-use Obsidian Starter Vault & cross-client AI rules templates (`init-vault`) | — | Included |
 
 <!-- VAULTBRIDGE_PRO_LINKS_START -->
-**VaultBridge Pro (v1.0.0 — $29 one-time)** checkout via Creem.io is going live shortly — star/watch this repository or follow [`@udvoid`](https://x.com/udvoid) for the live release link.
+**VaultBridge Pro (v1.0.0 — $29 one-time)** checkout via Creem.io is going live shortly — star/watch this repository or follow [`@udvoid1994`](https://x.com/udvoid1994) for the live release link.
 <!-- VAULTBRIDGE_PRO_LINKS_END -->
 
 ---
